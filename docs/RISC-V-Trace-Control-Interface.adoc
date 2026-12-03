@@ -1301,7 +1301,7 @@ down, and other register locations may be inaccessible. Hardware may take an arb
 [cols="6%,24%,~,7%,7%",options="header"]
 |===
 |*Bit* |*Field* |*Description* |*RW* |*Reset*
-|15:0 |trFunnelDisInput |*1:* Funnel input *#n* (bit position in register) is disabled. Incoming messages are read from diabled input but discarded.|WARL|<<Undef,Undef>>
+|15:0 |trFunnelDisInput |*1:* Funnel input *#n* (bit position in register) is disabled. Incoming messages are read from disabled input but discarded.|WARL|<<Undef,Undef>>
 |31:16 |--|Reserved|--|0
 |===
 
